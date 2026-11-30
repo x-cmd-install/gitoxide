@@ -14,13 +14,13 @@ x install gitoxide
 
 ## Code insight
 
-Total: **467,362** lines of code across **2268** files in the top 5 languages.
+Total: **469,955** lines of code across **2273** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 439,567 | 4,092 | 33,773 | 1802 |
-| Sh | 21,728 | 2,335 | 3,021 | 361 |
-| Toml | 4,999 | 687 | 1,003 | 103 |
+| Rust | 441,905 | 4,104 | 33,921 | 1801 |
+| Sh | 21,971 | 2,369 | 3,052 | 367 |
+| Toml | 5,011 | 688 | 1,003 | 103 |
 | Html | 324 | 0 | 3 | 1 |
 | C | 279 | 12 | 18 | 1 |
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.62.0` (2026-11-22)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-11-30
 - **Assets in release**: 40
 
 ## Popularity
 
-- **Stars**: 12,180 · **Forks**: 610 · **Open issues**: 825 · **Contributors**: 231
+- **Stars**: 12,180 · **Forks**: 610 · **Open issues**: 826 · **Contributors**: 235
 
 ## Totals (cumulative)
 
-- **Releases**: 93 · **Merged PRs**: 1737 · **Open PRs**: 20 · **Closed issues**: 819 · **Open issues**: 6 · **Commits**: 17550
+- **Releases**: 93 · **Merged PRs**: 1742 · **Open PRs**: 25 · **Closed issues**: 821 · **Open issues**: 5 · **Commits**: 17598
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-30 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-08-31 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-02 | 9 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-04 | 17 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-09 | 25 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-10-31 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-01 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-01 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-03 | 9 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-05 | 17 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-10 | 25 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -118,4 +118,4 @@ Install metadata for gitoxide lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:26:29Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:47:04Z._
