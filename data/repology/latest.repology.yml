@@ -183,9 +183,9 @@
   srcname: mingw-w64-gitoxide
   binname: mingw-w64-clang-x86_64-gitoxide
   visiblename: mingw-w64-clang-x86_64-gitoxide
-  version: 0.61.0
-  origversion: 0.61.0-1
-  status: outdated
+  version: 0.62.0
+  origversion: 0.62.0-1
+  status: newest
   summary: An idiomatic, lean, fast & safe pure Rust implementation of Git (mingw-w64)
   licenses:
     - spdx:Apache-2.0 OR MIT
@@ -193,9 +193,9 @@
   srcname: mingw-w64-gitoxide
   binname: mingw-w64-clang-aarch64-gitoxide
   visiblename: mingw-w64-clang-aarch64-gitoxide
-  version: 0.61.0
-  origversion: 0.61.0-1
-  status: outdated
+  version: 0.62.0
+  origversion: 0.62.0-1
+  status: newest
   summary: An idiomatic, lean, fast & safe pure Rust implementation of Git (mingw-w64)
   licenses:
     - spdx:Apache-2.0 OR MIT
@@ -203,9 +203,9 @@
   srcname: mingw-w64-gitoxide
   binname: mingw-w64-ucrt-x86_64-gitoxide
   visiblename: mingw-w64-ucrt-x86_64-gitoxide
-  version: 0.61.0
-  origversion: 0.61.0-1
-  status: outdated
+  version: 0.62.0
+  origversion: 0.62.0-1
+  status: newest
   summary: An idiomatic, lean, fast & safe pure Rust implementation of Git (mingw-w64)
   licenses:
     - spdx:Apache-2.0 OR MIT
@@ -269,6 +269,15 @@
   licenses:
     - MIT
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: gitoxide
+  visiblename: gitoxide
+  version: 0.61.0
+  origversion: null
+  status: outdated
+  summary: Command-line application for interacting with git repositories
+  maintainers:
+    - hythera@github
 - repo: nix_unstable
   srcname: gitoxide
   visiblename: gitoxide
@@ -286,26 +295,14 @@
     - gitoxide-debuginfo
     - gitoxide-debugsource
   visiblename: gitoxide
-  version: 0.61.0
-  origversion: 0.61.0-1.1
-  status: outdated
+  version: 0.62.0
+  origversion: 0.62.0-1.1
+  status: newest
   summary: An idiomatic & safe pure-Rust implementation of Git
   licenses:
     - (Apache-2.0 OR MIT) AND MPL-2.0
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: gitoxide
-  binname: gitoxide
-  visiblename: gitoxide
-  version: 0.56.0
-  origversion: 0.56.0-1
-  status: outdated
-  summary: An idiomatic, lean, fast & safe pure Rust implementation of Git
-  licenses:
-    - MIT
-    - Apache-2.0
 - repo: scoop
   subrepo: main
   binname: gitoxide
