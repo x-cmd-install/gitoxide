@@ -14,13 +14,13 @@ x install gitoxide
 
 ## Code insight
 
-Total: **519,708** lines of code across **2409** files in the top 5 languages.
+Total: **522,885** lines of code across **2418** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 485,168 | 5,328 | 38,611 | 1896 |
-| Sh | 23,453 | 2,645 | 3,198 | 400 |
-| Toml | 5,410 | 752 | 1,088 | 108 |
+| Rust | 487,917 | 5,292 | 38,777 | 1900 |
+| Sh | 23,880 | 2,746 | 3,221 | 405 |
+| Toml | 5,411 | 752 | 1,088 | 108 |
 | Json | 4,817 | 0 | 0 | 4 |
 | Html | 324 | 0 | 3 | 1 |
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,232 · **Forks**: 620 · **Open issues**: 830 · **Contributors**: 252
+- **Stars**: 12,240 · **Forks**: 622 · **Open issues**: 830 · **Contributors**: 252
 
 ## Totals (cumulative)
 
-- **Releases**: 93 · **Merged PRs**: 1785 · **Open PRs**: 11 · **Closed issues**: 830 · **Open issues**: 0 · **Commits**: 17902
+- **Releases**: 93 · **Merged PRs**: 1787 · **Open PRs**: 9 · **Closed issues**: 830 · **Open issues**: 0 · **Commits**: 17920
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-13 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-13 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-15 | 9 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-17 | 17 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-22 | 25 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-13 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-14 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-14 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-16 | 9 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-18 | 17 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-23 | 24 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -118,4 +118,4 @@ Install metadata for gitoxide lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:23:46Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:19:39Z._
