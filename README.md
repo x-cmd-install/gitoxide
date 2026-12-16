@@ -14,12 +14,12 @@ x install gitoxide
 
 ## Code insight
 
-Total: **524,829** lines of code across **2428** files in the top 5 languages.
+Total: **525,244** lines of code across **2431** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 489,674 | 5,313 | 38,896 | 1901 |
-| Sh | 24,066 | 2,780 | 3,240 | 414 |
+| Rust | 490,083 | 5,321 | 38,934 | 1904 |
+| Sh | 24,072 | 2,777 | 3,240 | 414 |
 | Toml | 5,412 | 752 | 1,088 | 108 |
 | Json | 4,817 | 0 | 0 | 4 |
 | Html | 324 | 0 | 3 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.62.0` (2026-11-22)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-16
 - **Assets in release**: 40
 
 ## Popularity
 
-- **Stars**: 12,250 · **Forks**: 623 · **Open issues**: 831 · **Contributors**: 254
+- **Stars**: 12,253 · **Forks**: 626 · **Open issues**: 831 · **Contributors**: 256
 
 ## Totals (cumulative)
 
-- **Releases**: 93 · **Merged PRs**: 1794 · **Open PRs**: 9 · **Closed issues**: 831 · **Open issues**: 0 · **Commits**: 17952
+- **Releases**: 93 · **Merged PRs**: 1805 · **Open PRs**: 12 · **Closed issues**: 831 · **Open issues**: 0 · **Commits**: 17977
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-16 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-16 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-18 | 9 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-20 | 17 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-25 | 24 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-16 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-17 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-17 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-19 | 9 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-21 | 17 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-26 | 24 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -109,6 +109,19 @@ Lowest-scoring checks:
 | [gitoxide-small-v0.62.0-x86_64-pc-windows-msvc.zip](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-small-v0.62.0-x86_64-pc-windows-msvc.zip) | 5.7 MiB | `native/win/x64` |
 | [hashes.sha256](https://github.com/Byron/gitoxide/releases/download/v0.62.0/hashes.sha256) | 4.5 KiB | `other` |
 
+## Distribution status
+
+Reported by **60** distros on [repology.org](https://repology.org/project/gitoxide). **16** are ✅ on the latest upstream release, **14** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.56.0` | ⚠️ outdated |
+| Homebrew | `0.62.0` | ✅ latest |
+| Nix unstable | `0.62.0` | ✅ latest |
+| Void | `0.55.0` | ⚠️ outdated |
+| Alpine edge | `0.14.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.62.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for gitoxide lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gitoxide` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -118,4 +131,4 @@ Install metadata for gitoxide lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:18:33Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T12:44:32Z._
