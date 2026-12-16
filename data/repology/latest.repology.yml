@@ -1,27 +1,13 @@
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: gitoxide
-  binname: gitoxide
+- repo: wikidata
+  srcname: Q137191887
   visiblename: gitoxide
-  version: 0.56.0
-  origversion: 0.56.0-1
-  status: outdated
-  summary: An idiomatic, lean, fast & safe pure Rust implementation of Git
+  version: 0.62.0
+  origversion: null
+  status: newest
+  summary: pure Rust implementation of Git
   licenses:
-    - MIT
-    - Apache-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: gitoxide
-  binname: gitoxide
-  visiblename: gitoxide
-  version: 0.56.0
-  origversion: 0.56.0-1
-  status: outdated
-  summary: An idiomatic, lean, fast & safe pure Rust implementation of Git
-  licenses:
-    - MIT
-    - Apache-2.0
+    - Apache License 2.0
+    - MIT License
 - repo: alpine_edge
   subrepo: testing
   srcname: gitoxide
@@ -123,7 +109,7 @@
   binname: gitoxide
   visiblename: devel/gitoxide
   version: 0.62.0
-  origversion: 0.62.0_1
+  origversion: 0.62.0_2
   status: newest
   summary: Idiomatic, lean, fast & safe pure Rust implementation of Git
   maintainers:
@@ -167,6 +153,30 @@
     - MIT
   categories:
     - devel
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: gitoxide
+  binname: gitoxide
+  visiblename: gitoxide
+  version: 0.56.0
+  origversion: 0.56.0-1
+  status: outdated
+  summary: An idiomatic, lean, fast & safe pure Rust implementation of Git
+  licenses:
+    - MIT
+    - Apache-2.0
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: gitoxide
+  binname: gitoxide
+  visiblename: gitoxide
+  version: 0.56.0
+  origversion: 0.56.0-1
+  status: outdated
+  summary: An idiomatic, lean, fast & safe pure Rust implementation of Git
+  licenses:
+    - MIT
+    - Apache-2.0
 - repo: manjaro_unstable
   subrepo: extra
   srcname: gitoxide
@@ -209,16 +219,6 @@
   summary: An idiomatic, lean, fast & safe pure Rust implementation of Git (mingw-w64)
   licenses:
     - spdx:Apache-2.0 OR MIT
-- repo: wikidata
-  srcname: Q137191887
-  visiblename: gitoxide
-  version: 0.62.0
-  origversion: null
-  status: newest
-  summary: pure Rust implementation of Git
-  licenses:
-    - Apache License 2.0
-    - MIT License
 - repo: nix_stable_24_05
   srcname: gitoxide
   visiblename: gitoxide
@@ -306,7 +306,7 @@
     - gitoxide-debugsource
   visiblename: gitoxide
   version: 0.62.0
-  origversion: 0.62.0-1.1
+  origversion: 0.62.0-1.2
   status: newest
   summary: An idiomatic & safe pure-Rust implementation of Git
   licenses:
