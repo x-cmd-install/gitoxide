@@ -14,13 +14,13 @@ x install gitoxide
 
 ## 代码洞察
 
-合计: **527,183** 行代码（覆盖前 5 种语言、共 **2441** 个文件）。
+合计: **573,591** 行代码（覆盖前 5 种语言、共 **2509** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 491,856 | 5,330 | 38,997 | 1904 |
-| Sh | 24,247 | 2,811 | 3,259 | 424 |
-| Toml | 5,403 | 746 | 1,087 | 108 |
+| Rust | 537,739 | 5,658 | 40,988 | 1957 |
+| Sh | 24,716 | 2,883 | 3,308 | 439 |
+| Toml | 5,456 | 838 | 1,090 | 108 |
 | Json | 4,817 | 0 | 0 | 4 |
 | Html | 324 | 0 | 3 | 1 |
 
@@ -42,27 +42,27 @@ x install gitoxide
 ## 发布
 
 - **最新版本**: `v0.62.0` (2026-11-22)
-- **最近提交**: 2026-12-20
+- **最近提交**: 2026-12-21
 - **Release 含资产**: 40 个
 
 ## 流行度
 
-- **Star**: 12,264 · **Fork**: 628 · **开放 issue**: 831 · **贡献者**: 258
+- **Star**: 12,268 · **Fork**: 629 · **开放 issue**: 831 · **贡献者**: 258
 
 ## 累计统计
 
-- **发布数**: 93 · **已合并 PR**: 1817 · **开放 PR**: 10 · **已关闭 issue**: 831 · **开放 issue**: 0 · **提交数**: 18027
+- **发布数**: 93 · **已合并 PR**: 1824 · **开放 PR**: 8 · **已关闭 issue**: 831 · **开放 issue**: 0 · **提交数**: 18198
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-21 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-21 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-23 | 8 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-25 | 16 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-30 | 24 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-21 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-22 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-22 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-24 | 8 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-26 | 16 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-31 | 24 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
@@ -109,6 +109,19 @@ x install gitoxide
 | [gitoxide-small-v0.62.0-x86_64-pc-windows-msvc.zip](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-small-v0.62.0-x86_64-pc-windows-msvc.zip) | 5.7 MiB | `native/win/x64` |
 | [hashes.sha256](https://github.com/Byron/gitoxide/releases/download/v0.62.0/hashes.sha256) | 4.5 KiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/gitoxide) 上共有 **60** 个发行版报告此项目。**16** 个 ✅ 已是最新上游版本，**14** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `0.56.0` | ⚠️ outdated |
+| Homebrew | `0.62.0` | ✅ latest |
+| Nix unstable | `0.62.0` | ✅ latest |
+| Void | `0.55.0` | ⚠️ outdated |
+| Alpine edge | `0.14.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.62.0` | ✅ latest |
+
 ## 改进这些数据
 
 gitoxide 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `gitoxide` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -118,4 +131,4 @@ gitoxide 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T05:40:36Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T06:10:35Z._
