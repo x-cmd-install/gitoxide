@@ -14,12 +14,12 @@ x install gitoxide
 
 ## Code insight
 
-Total: **577,497** lines of code across **2527** files in the top 5 languages.
+Total: **578,430** lines of code across **2528** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 541,823 | 5,690 | 41,245 | 1969 |
-| Sh | 24,975 | 2,952 | 3,326 | 444 |
+| Rust | 542,755 | 5,736 | 41,293 | 1970 |
+| Sh | 24,976 | 2,956 | 3,326 | 444 |
 | Toml | 5,467 | 839 | 1,092 | 108 |
 | Json | 4,362 | 0 | 0 | 4 |
 | Html | 334 | 0 | 3 | 2 |
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,288 · **Forks**: 639 · **Open issues**: 837 · **Contributors**: 262
+- **Stars**: 12,290 · **Forks**: 638 · **Open issues**: 837 · **Contributors**: 262
 
 ## Totals (cumulative)
 
-- **Releases**: 93 · **Merged PRs**: 1847 · **Open PRs**: 26 · **Closed issues**: 833 · **Open issues**: 4 · **Commits**: 18286
+- **Releases**: 93 · **Merged PRs**: 1853 · **Open PRs**: 24 · **Closed issues**: 833 · **Open issues**: 4 · **Commits**: 18306
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-27 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-27 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-29 | 8 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-31 | 16 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-05 | 24 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-27 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-28 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-28 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-30 | 8 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-01 | 15 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-06 | 24 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -118,4 +118,4 @@ Install metadata for gitoxide lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:31:07Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:22:23Z._
