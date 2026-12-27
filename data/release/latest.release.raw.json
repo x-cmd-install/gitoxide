@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 15058917,
       "digest": "sha256:9523395d12ee7a105514a3531f2a571807699fd12e24d3be219ad1ebad9b57ab",
-      "download_count": 44,
+      "download_count": 45,
       "created_at": "2026-11-23T03:40:42Z",
       "updated_at": "2026-11-23T03:40:43Z",
       "browser_download_url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.62.0/gitoxide-lean-v0.62.0-x86_64-pc-windows-gnu.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 13250840,
       "digest": "sha256:e7519ad97ce2a72139c483069e0ee1ab23db342f7bde34f756698a02b0081067",
-      "download_count": 90,
+      "download_count": 91,
       "created_at": "2026-11-23T03:43:09Z",
       "updated_at": "2026-11-23T03:43:10Z",
       "browser_download_url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.62.0/gitoxide-max-pure-v0.62.0-aarch64-apple-darwin.tar.gz"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 14795338,
       "digest": "sha256:f7f4918b24b39b3d430ac0067b00a0575576a0cdc46b8c9440a26b0435a1b676",
-      "download_count": 96,
+      "download_count": 100,
       "created_at": "2026-11-23T03:36:42Z",
       "updated_at": "2026-11-23T03:36:43Z",
       "browser_download_url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.62.0/gitoxide-max-pure-v0.62.0-x86_64-pc-windows-msvc.zip"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 14718928,
       "digest": "sha256:5797dc1797857c8cc03cc05ed88b2674cf67cbb7d4513c782a60934155faeb5e",
-      "download_count": 235,
+      "download_count": 237,
       "created_at": "2026-11-23T03:31:29Z",
       "updated_at": "2026-11-23T03:31:29Z",
       "browser_download_url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.62.0/gitoxide-max-pure-v0.62.0-x86_64-unknown-linux-gnu.tar.gz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 14865845,
       "digest": "sha256:bdd6fa1cb52cee3485d5febd9410da5685e2efce30e7053beb106eda0c7e271e",
-      "download_count": 269,
+      "download_count": 273,
       "created_at": "2026-11-23T03:30:35Z",
       "updated_at": "2026-11-23T03:30:35Z",
       "browser_download_url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.62.0/gitoxide-max-pure-v0.62.0-x86_64-unknown-linux-musl.tar.gz"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 13531194,
       "digest": "sha256:9d3bda24978840d9ee29777c462df9fb6461a6fd835b87c2048d28a4031b883e",
-      "download_count": 46,
+      "download_count": 47,
       "created_at": "2026-11-23T03:47:57Z",
       "updated_at": "2026-11-23T03:47:58Z",
       "browser_download_url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.62.0/gitoxide-max-v0.62.0-aarch64-apple-darwin.tar.gz"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 14615652,
       "digest": "sha256:d758596b2f9aa14d663949b78d50b53cdfbe29d05ce97dd63419b5086d0ba432",
-      "download_count": 206,
+      "download_count": 222,
       "created_at": "2026-11-23T03:40:14Z",
       "updated_at": "2026-11-23T03:40:15Z",
       "browser_download_url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.62.0/gitoxide-max-v0.62.0-aarch64-pc-windows-msvc.zip"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 14362755,
       "digest": "sha256:9380bdf991bf57109ab54bcc42df9b8a914610932d5702323646f0ce8a6d1e79",
-      "download_count": 64,
+      "download_count": 73,
       "created_at": "2026-11-23T03:35:11Z",
       "updated_at": "2026-11-23T03:35:12Z",
       "browser_download_url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.62.0/gitoxide-max-v0.62.0-i686-pc-windows-msvc.zip"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 15422357,
       "digest": "sha256:deee699af653526fa6cedbf4fc984fee74b94a8db7459d8fbd55e18de6b556c4",
-      "download_count": 28,
+      "download_count": 29,
       "created_at": "2026-11-23T03:33:50Z",
       "updated_at": "2026-11-23T03:33:50Z",
       "browser_download_url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.62.0/gitoxide-max-v0.62.0-x86_64-pc-windows-gnu.zip"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 15685967,
       "digest": "sha256:8e808d647f69346d91cc9c6c405febd5b34723f71ccdcfa2020d8192d48836f7",
-      "download_count": 465,
+      "download_count": 496,
       "created_at": "2026-11-23T03:35:32Z",
       "updated_at": "2026-11-23T03:35:34Z",
       "browser_download_url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.62.0/gitoxide-max-v0.62.0-x86_64-pc-windows-msvc.zip"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 6015177,
       "digest": "sha256:74776f6b15ed3db2da4a5c85417037cec3cf4c6415bbda2263b8979b7f389410",
-      "download_count": 50,
+      "download_count": 51,
       "created_at": "2026-11-23T03:37:18Z",
       "updated_at": "2026-11-23T03:37:18Z",
       "browser_download_url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.62.0/gitoxide-small-v0.62.0-x86_64-pc-windows-msvc.zip"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 4635,
       "digest": "sha256:5f22fdf56487e59341bea5084251903331b2ebb7f60ed6fa923844dd839417f7",
-      "download_count": 376,
+      "download_count": 386,
       "created_at": "2026-11-23T03:56:05Z",
       "updated_at": "2026-11-23T03:56:05Z",
       "browser_download_url": "https://github.com/GitoxideLabs/gitoxide/releases/download/v0.62.0/hashes.sha256"
