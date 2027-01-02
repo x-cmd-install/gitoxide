@@ -14,13 +14,13 @@ x install gitoxide
 
 ## Code insight
 
-Total: **586,376** lines of code across **2548** files in the top 5 languages.
+Total: **588,871** lines of code across **2552** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 550,057 | 5,793 | 41,703 | 1978 |
-| Sh | 25,607 | 3,052 | 3,393 | 456 |
-| Toml | 5,480 | 844 | 1,096 | 108 |
+| Rust | 552,472 | 5,838 | 41,814 | 1979 |
+| Sh | 25,681 | 3,073 | 3,406 | 459 |
+| Toml | 5,486 | 844 | 1,096 | 108 |
 | Json | 4,362 | 0 | 0 | 4 |
 | Html | 334 | 0 | 3 | 2 |
 
@@ -41,73 +41,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.62.0` (2026-11-22)
-- **Last commit**: 2027-01-01
-- **Assets in release**: 40
+- **Latest**: `v0.63.0` (2027-01-02)
+- **Last commit**: 2027-01-02
 
 ## Popularity
 
-- **Stars**: 12,303 · **Forks**: 649 · **Open issues**: 838 · **Contributors**: 264
+- **Stars**: 12,307 · **Forks**: 650 · **Open issues**: 838 · **Contributors**: 264
 
 ## Totals (cumulative)
 
-- **Releases**: 93 · **Merged PRs**: 1876 · **Open PRs**: 38 · **Closed issues**: 837 · **Open issues**: 1 · **Commits**: 18464
+- **Releases**: 95 · **Merged PRs**: 1891 · **Open PRs**: 37 · **Closed issues**: 837 · **Open issues**: 1 · **Commits**: 18514
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-11-02 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-03 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-05 | 8 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-06 | 15 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-11 | 24 | 0 | 0 | 0 | 0 | 0 |
-
-## Release assets
-
-| Asset | Size | Target |
-|-------|-----:|--------|
-| [gitoxide-lean-v0.62.0-aarch64-apple-darwin.tar.gz](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-lean-v0.62.0-aarch64-apple-darwin.tar.gz) | 12.6 MiB | `native/darwin/arm64` |
-| [gitoxide-lean-v0.62.0-aarch64-pc-windows-msvc.zip](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-lean-v0.62.0-aarch64-pc-windows-msvc.zip) | 13.6 MiB | `native/win/arm64` |
-| [gitoxide-lean-v0.62.0-i686-pc-windows-msvc.zip](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-lean-v0.62.0-i686-pc-windows-msvc.zip) | 13.4 MiB | `native/win/x64` |
-| [gitoxide-lean-v0.62.0-universal-apple-darwin.tar.gz](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-lean-v0.62.0-universal-apple-darwin.tar.gz) | 26.0 MiB | `native/darwin/x64` |
-| [gitoxide-lean-v0.62.0-x86_64-apple-darwin.tar.gz](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-lean-v0.62.0-x86_64-apple-darwin.tar.gz) | 13.5 MiB | `native/darwin/x64` |
-| [gitoxide-lean-v0.62.0-x86_64-pc-windows-gnu.zip](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-lean-v0.62.0-x86_64-pc-windows-gnu.zip) | 14.4 MiB | `native/win/x64` |
-| [gitoxide-lean-v0.62.0-x86_64-pc-windows-msvc.zip](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-lean-v0.62.0-x86_64-pc-windows-msvc.zip) | 14.6 MiB | `native/win/x64` |
-| [gitoxide-max-pure-v0.62.0-aarch64-apple-darwin.tar.gz](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-max-pure-v0.62.0-aarch64-apple-darwin.tar.gz) | 12.6 MiB | `native/darwin/arm64` |
-| [gitoxide-max-pure-v0.62.0-aarch64-pc-windows-msvc.zip](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-max-pure-v0.62.0-aarch64-pc-windows-msvc.zip) | 13.4 MiB | `native/win/arm64` |
-| [gitoxide-max-pure-v0.62.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-max-pure-v0.62.0-aarch64-unknown-linux-gnu.tar.gz) | 13.0 MiB | `native/linux/arm64/glibc` |
-| [gitoxide-max-pure-v0.62.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-max-pure-v0.62.0-aarch64-unknown-linux-musl.tar.gz) | 13.1 MiB | `native/linux/arm64/musl` |
-| [gitoxide-max-pure-v0.62.0-arm-unknown-linux-gnueabihf.tar.gz](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-max-pure-v0.62.0-arm-unknown-linux-gnueabihf.tar.gz) | 13.3 MiB | `native/linux/arm/glibc` |
-| [gitoxide-max-pure-v0.62.0-arm-unknown-linux-musleabihf.tar.gz](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-max-pure-v0.62.0-arm-unknown-linux-musleabihf.tar.gz) | 13.4 MiB | `native/linux/arm/musl` |
-| [gitoxide-max-pure-v0.62.0-i686-pc-windows-msvc.zip](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-max-pure-v0.62.0-i686-pc-windows-msvc.zip) | 12.9 MiB | `native/win/x64` |
-| [gitoxide-max-pure-v0.62.0-i686-unknown-linux-gnu.tar.gz](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-max-pure-v0.62.0-i686-unknown-linux-gnu.tar.gz) | 14.2 MiB | `native/linux/x86/glibc` |
-| [gitoxide-max-pure-v0.62.0-i686-unknown-linux-musl.tar.gz](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-max-pure-v0.62.0-i686-unknown-linux-musl.tar.gz) | 13.8 MiB | `native/linux/x86/musl` |
-| [gitoxide-max-pure-v0.62.0-powerpc64le-unknown-linux-gnu.tar.gz](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-max-pure-v0.62.0-powerpc64le-unknown-linux-gnu.tar.gz) | 14.7 MiB | `native/unknown` |
-| [gitoxide-max-pure-v0.62.0-riscv64gc-unknown-linux-gnu.tar.gz](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-max-pure-v0.62.0-riscv64gc-unknown-linux-gnu.tar.gz) | 13.7 MiB | `native/linux/riscv64/glibc` |
-| [gitoxide-max-pure-v0.62.0-s390x-unknown-linux-gnu.tar.gz](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-max-pure-v0.62.0-s390x-unknown-linux-gnu.tar.gz) | 15.5 MiB | `native/unknown` |
-| [gitoxide-max-pure-v0.62.0-universal-apple-darwin.tar.gz](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-max-pure-v0.62.0-universal-apple-darwin.tar.gz) | 26.2 MiB | `native/darwin/x64` |
-| [gitoxide-max-pure-v0.62.0-x86_64-apple-darwin.tar.gz](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-max-pure-v0.62.0-x86_64-apple-darwin.tar.gz) | 13.6 MiB | `native/darwin/x64` |
-| [gitoxide-max-pure-v0.62.0-x86_64-pc-windows-gnu.zip](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-max-pure-v0.62.0-x86_64-pc-windows-gnu.zip) | 13.7 MiB | `native/win/x64` |
-| [gitoxide-max-pure-v0.62.0-x86_64-pc-windows-msvc.zip](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-max-pure-v0.62.0-x86_64-pc-windows-msvc.zip) | 14.1 MiB | `native/win/x64` |
-| [gitoxide-max-pure-v0.62.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-max-pure-v0.62.0-x86_64-unknown-linux-gnu.tar.gz) | 14.0 MiB | `native/linux/x64/glibc` |
-| [gitoxide-max-pure-v0.62.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-max-pure-v0.62.0-x86_64-unknown-linux-musl.tar.gz) | 14.2 MiB | `native/linux/x64/musl` |
-| [gitoxide-max-v0.62.0-aarch64-apple-darwin.tar.gz](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-max-v0.62.0-aarch64-apple-darwin.tar.gz) | 12.9 MiB | `native/darwin/arm64` |
-| [gitoxide-max-v0.62.0-aarch64-pc-windows-msvc.zip](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-max-v0.62.0-aarch64-pc-windows-msvc.zip) | 13.9 MiB | `native/win/arm64` |
-| [gitoxide-max-v0.62.0-i686-pc-windows-msvc.zip](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-max-v0.62.0-i686-pc-windows-msvc.zip) | 13.7 MiB | `native/win/x64` |
-| [gitoxide-max-v0.62.0-universal-apple-darwin.tar.gz](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-max-v0.62.0-universal-apple-darwin.tar.gz) | 26.7 MiB | `native/darwin/x64` |
-| [gitoxide-max-v0.62.0-x86_64-apple-darwin.tar.gz](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-max-v0.62.0-x86_64-apple-darwin.tar.gz) | 13.9 MiB | `native/darwin/x64` |
-| [gitoxide-max-v0.62.0-x86_64-pc-windows-gnu.zip](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-max-v0.62.0-x86_64-pc-windows-gnu.zip) | 14.7 MiB | `native/win/x64` |
-| [gitoxide-max-v0.62.0-x86_64-pc-windows-msvc.zip](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-max-v0.62.0-x86_64-pc-windows-msvc.zip) | 15.0 MiB | `native/win/x64` |
-| [gitoxide-small-v0.62.0-aarch64-apple-darwin.tar.gz](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-small-v0.62.0-aarch64-apple-darwin.tar.gz) | 5.0 MiB | `native/darwin/arm64` |
-| [gitoxide-small-v0.62.0-aarch64-pc-windows-msvc.zip](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-small-v0.62.0-aarch64-pc-windows-msvc.zip) | 5.4 MiB | `native/win/arm64` |
-| [gitoxide-small-v0.62.0-i686-pc-windows-msvc.zip](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-small-v0.62.0-i686-pc-windows-msvc.zip) | 5.3 MiB | `native/win/x64` |
-| [gitoxide-small-v0.62.0-universal-apple-darwin.tar.gz](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-small-v0.62.0-universal-apple-darwin.tar.gz) | 10.4 MiB | `native/darwin/x64` |
-| [gitoxide-small-v0.62.0-x86_64-apple-darwin.tar.gz](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-small-v0.62.0-x86_64-apple-darwin.tar.gz) | 5.5 MiB | `native/darwin/x64` |
-| [gitoxide-small-v0.62.0-x86_64-pc-windows-gnu.zip](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-small-v0.62.0-x86_64-pc-windows-gnu.zip) | 5.5 MiB | `native/win/x64` |
-| [gitoxide-small-v0.62.0-x86_64-pc-windows-msvc.zip](https://github.com/Byron/gitoxide/releases/download/v0.62.0/gitoxide-small-v0.62.0-x86_64-pc-windows-msvc.zip) | 5.7 MiB | `native/win/x64` |
-| [hashes.sha256](https://github.com/Byron/gitoxide/releases/download/v0.62.0/hashes.sha256) | 4.5 KiB | `other` |
+| 30d | 2026-12-03 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-03 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-04 | 6 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-06 | 10 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-07 | 17 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-12 | 26 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -118,4 +72,4 @@ Install metadata for gitoxide lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:33:56Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:06:34Z._
